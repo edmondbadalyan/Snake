@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0feacaf7ada98b84e9507dad10798e7d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _colyseusSettings: {fileID: 11400000, guid: 6fb2db31a6709fd4f947222e9b85984c, type: 2}
+  - controllerPrefab: {fileID: 4995165665586375400, guid: 4035710e59149c14492ced5e67c53536, type: 3}
+  - snakePrefab: {fileID: 6190772807231891047, guid: 735b3f3996d78194586fdc67842bc79e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
